@@ -11,4 +11,4 @@
 
 ## Servers
 
-[Server](https://github.com/xXBuilderBXx/RevoltSharp/wiki) | [Role](https://github.com/xXBuilderBXx/RevoltSharp/wiki)
+[Server](https://github.com/xXBuilderBXx/RevoltSharp/wiki/Servers#server) | [Role](https://github.com/xXBuilderBXx/RevoltSharp/wiki/Servers#role)
